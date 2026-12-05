@@ -69,13 +69,24 @@ Hey! I'm **Prathaa!!!** — a second-year B.Tech student specializing in **Artif
 | **AcreMatrix** | AI-powered real-estate valuation with explainable property price prediction. |
 | **Loop of Legends** | An RPG-inspired gaming website built around immersive web experiences. |
 
-<div align="center">
 
-<a href="https://github.com/prathaaa8806/Aurevix"><img src="https://img.shields.io/badge/AUREVIX-8B101D?style=for-the-badge&logo=github&logoColor=white" alt="Aurevix repository"/></a>
-<a href="https://github.com/prathaaa8806/AcreMatrix"><img src="https://img.shields.io/badge/ACREMATRIX-8B101D?style=for-the-badge&logo=github&logoColor=white" alt="AcreMatrix repository"/></a>
-<a href="https://github.com/prathaaa8806/loop-of-legends"><img src="https://img.shields.io/badge/LOOP%20OF%20LEGENDS-8B101D?style=for-the-badge&logo=github&logoColor=white" alt="Loop of Legends repository"/></a>
-
-</div>
+<p align="center">
+  <a href="https://github.com/prathaaa8806/Aether">
+    <img src="https://img.shields.io/badge/⚡_AETHER_CORE_ENGINE-8B101D?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://github.com/prathaaa8806/EDITH">
+    <img src="https://img.shields.io/badge/QADAPT-D71930?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://github.com/prathaaa8806/Aurevix">
+    <img src="https://img.shields.io/badge/AUREVIX-8B101D?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://github.com/prathaaa8806/AcreMatrix">
+    <img src="https://img.shields.io/badge/ACREMATRIX-D71930?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://github.com/prathaaa8806/loop-of-legends">
+    <img src="https://img.shields.io/badge/LOOP_OF_LEGENDS-8B101D?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
