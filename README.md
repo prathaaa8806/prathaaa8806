@@ -161,9 +161,6 @@
 <!-- ===================================================================== -->
 <!-- SCENE 08 — CINEMATIC ENDING                                           -->
 <!-- ===================================================================== -->
-<img src="./assets/animations/spiderverse-ending.gif" alt="Miles Morales and Spider-Gwen swinging across the skyline — Anyone can wear the mask. Keep building your own universe." width="100%"/>
-
-<br/>
 
 <img src="./assets/spiderverse-footer.svg?v=1" alt="Spider-Verse Footer — Anyone can wear the mask. Keep building your own universe." width="100%"/>
 
