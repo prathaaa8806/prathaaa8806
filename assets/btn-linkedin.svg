@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 84" width="100%" role="img" aria-label="Connect via LINKEDIN">
+  <title>Connect via LINKEDIN</title>
+  <desc>LINKEDIN: Pratha More</desc>
+  <defs>
+    <style>
+  .sans { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif; }
+  .mono { font-family: 'Cascadia Code', 'Consolas', ui-monospace, monospace; }
+  @keyframes pulseSlow { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+  @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+  @keyframes glitchShift {
+    0%, 88%, 100% { transform: translate(0, 0); opacity: 0; }
+    90% { transform: translate(-5px, 1px); opacity: .75; }
+    92% { transform: translate(4px, -1px); opacity: .65; }
+    94% { transform: translate(-2px, 0); opacity: .45; }
+  }
+  @keyframes glitchCore {
+    0%, 88%, 100% { transform: translate(0, 0); }
+    90% { transform: translate(2px, 0); }
+    92% { transform: translate(-2px, 0); }
+  }
+  @keyframes webDash { to { stroke-dashoffset: -120; } }
+  @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+  @keyframes scanMove { 0% { transform: translateX(-160px); opacity: 0; } 15%, 85% { opacity: .85; } 100% { transform: translateX(1320px); opacity: 0; } }
+  .pulse { animation: pulseSlow 3.2s ease-in-out infinite; }
+  .float { animation: floatY 4.5s ease-in-out infinite; }
+  .glitch-r { animation: glitchShift 5s steps(1) infinite; }
+  .glitch-core { animation: glitchCore 5s steps(1) infinite; }
+  .web-flow { stroke-dasharray: 10 10; animation: webDash 3.6s linear infinite; }
+  .spin-cw { transform-box: fill-box; transform-origin: center; animation: spinSlow 24s linear infinite; }
+  .spin-ccw { transform-box: fill-box; transform-origin: center; animation: spinRev 18s linear infinite; }
+  .scan { animation: scanMove 4.2s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+  }
+</style>
+    <pattern id="halftoneRed" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="2.1" fill="#D71930" fill-opacity="0.14"/>
+    </pattern>
+    <pattern id="halftoneWhite" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="1.8" fill="#F2F0EC" fill-opacity="0.08"/>
+    </pattern>
+    <linearGradient id="redGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D71930"/>
+      <stop offset="100%" stop-color="#8B101D"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#08090D"/>
+      <stop offset="55%" stop-color="#0E1016"/>
+      <stop offset="100%" stop-color="#17191F"/>
+    </linearGradient>
+    <filter id="glowRed" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    
+  </defs>
+  
+        <polygon points="8,4 356,4 348,80 0,80" fill="#08090D" stroke="#D71930" stroke-width="2.5"/>
+        <polygon points="8,4 82,4 74,80 0,80" fill="#D71930"/>
+        <g transform="translate(26,28) scale(1.2)"><path d="M4.98 3.5a2.48 2.48 0 1 1 0 4.96 2.48 2.48 0 0 1 0-4.96zM3 9.5h4v11.5H3V9.5zm7 0h3.8v1.58h.05c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V21h-4V9.5z" fill="#F2F0EC"/></g>
+        <text x="96" y="34" fill="#D71930" class="mono" font-size="12" font-weight="700" letter-spacing="1.6">LINKEDIN</text>
+        <text x="96" y="59" fill="#F2F0EC" class="sans" font-size="16" font-weight="800">Pratha More</text>
+        
+</svg>
