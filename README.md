@@ -1,5 +1,5 @@
 
-# Hi, I'm Prathaa!!! 👋
+# Hi, I'm Pratha Vaibhav More 👋
 
 ### 🚀 About Me
 
