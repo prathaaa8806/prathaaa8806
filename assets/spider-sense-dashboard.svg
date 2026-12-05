@@ -32,7 +32,7 @@
     <!-- Honest Sync Badge -->
     <rect x="976" y="28" width="268" height="30" rx="15" fill="#08090D" stroke="#D71930" stroke-width="1.6"/>
     <circle cx="996" cy="43" r="4.5" fill="#D71930" class="pdot"/>
-    <text x="1010" y="47" fill="#F2F0EC" class="mono" font-size="11" font-weight="700">SYNCED · 2026-12-05 09:49 UTC</text>
+    <text x="1010" y="47" fill="#F2F0EC" class="mono" font-size="11" font-weight="700">SYNCED · 2026-12-05 09:52 UTC</text>
 
     
         <g transform="translate(36,102)">
@@ -57,7 +57,7 @@
           <rect width="286" height="86" rx="10" fill="#08090D" stroke="#F2F0EC" stroke-width="2"/>
           <rect x="0" y="0" width="6" height="86" rx="3" fill="#D71930"/>
           <text x="20" y="28" fill="#8B8D98" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.4">RECENT / 1YR ACTIVITY</text>
-          <text x="20" y="66" fill="#F2F0EC" class="sans" font-size="30" font-weight="900">53 events</text>
+          <text x="20" y="66" fill="#F2F0EC" class="sans" font-size="30" font-weight="900">78</text>
         </g>
 
     <!-- Left Panel: Top Languages -->
@@ -87,9 +87,9 @@
 
     <!-- Middle Panel: Contribution Activity -->
     <rect x="610" y="208" width="360" height="184" rx="12" fill="#08090D" stroke="#F2F0EC" stroke-opacity="0.55" stroke-width="1.8"/>
-    <text x="630" y="234" fill="#F2F0EC" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2">RECENT PUBLIC PUSH ACTIVITY (REST)</text>
+    <text x="630" y="234" fill="#F2F0EC" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2">14-WEEK CONTRIBUTION ACTIVITY (GRAPHQL)</text>
     <line x1="630" y1="366" x2="954" y2="366" stroke="#17191F" stroke-width="2"/>
-    <rect x="636" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="660" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="684" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="708" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="732" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="756" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="780" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="804" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="828" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="852" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="876" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="900" y="265" width="16" height="100" rx="3" fill="#D71930"/><rect x="924" y="344" width="16" height="21" rx="3" fill="#D71930"/><rect x="948" y="358" width="16" height="7" rx="3" fill="#D71930"/>
+    <rect x="636" y="357" width="16" height="8" rx="3" fill="#D71930"/><rect x="660" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="684" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="708" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="732" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="756" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="780" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="804" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="828" y="357" width="16" height="8" rx="3" fill="#D71930"/><rect x="852" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="876" y="359" width="16" height="6" rx="3" fill="#17191F"/><rect x="900" y="265" width="16" height="100" rx="3" fill="#D71930"/><rect x="924" y="339" width="16" height="26" rx="3" fill="#D71930"/><rect x="948" y="342" width="16" height="23" rx="3" fill="#D71930"/>
 
     <!-- Right Panel: Repo Overview -->
     <rect x="988" y="208" width="256" height="184" rx="12" fill="#08090D" stroke="#8B101D" stroke-width="2"/>
