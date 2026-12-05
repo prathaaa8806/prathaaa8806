@@ -66,4 +66,3 @@ Git, GitHub, VS Code, Visual Studio, Postman, PowerShell
 ---
 
 ✨ *Learning, Building, Innovating — One Project at a Time.*
-```
