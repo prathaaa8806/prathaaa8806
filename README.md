@@ -11,10 +11,6 @@
 
 <br/><br/>
 
-<img src="./assets/animations/spider-web-motion.gif" alt="Animated Spider-Verse web-line divider" width="100%"/>
-
-<br/><br/>
-
 <!-- ===================================================================== -->
 <!-- SCENE 02 — MY ORIGIN STORY                                            -->
 <!-- ===================================================================== -->
