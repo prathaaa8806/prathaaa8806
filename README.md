@@ -7,10 +7,6 @@
 
 <br/><br/>
 
-<img src="./assets/animations/miles-gwen-intro.gif" alt="Miles Morales and Spider-Gwen split-universe portal animation" width="90%"/>
-
-<br/><br/>
-
 <!-- ===================================================================== -->
 <!-- SCENE 02 — MY ORIGIN STORY                                            -->
 <!-- ===================================================================== -->
