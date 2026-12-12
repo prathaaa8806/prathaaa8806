@@ -59,9 +59,14 @@ Git, GitHub, VS Code, Visual Studio, Postman, PowerShell
 
 ### 🌐 Connect With Me
 
+- 🌐 **Portfolio:** [PRATHA V. MORE](https://pratha.runs-on.dev/)
 - 💻 GitHub: [Prathaa!!!](https://github.com/prathaaa8806)
 - 💼 LinkedIn: [Pratha More](https://www.linkedin.com/in/pratha-more-9598a931a/)
 - 📧 Email: [prathamore8806@gmail.com](mailto:prathamore8806@gmail.com)
+
+---
+
+✨ *Learning, Building, Innovating — One Project at a Time.*
 
 ---
 
