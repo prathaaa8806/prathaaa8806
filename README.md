@@ -3,10 +3,16 @@
 </p>
 
 <p align="center">
-  <a href="https://pratha.runs-on.dev/"><img src="https://img.shields.io/badge/Portfolio-pratha.runs--on.dev-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/pratha-more-9598a931a/"><img src="https://img.shields.io/badge/LinkedIn-Pratha%20More-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.holopin.io/@prathaaa8806"><img src="https://img.shields.io/badge/Holopin-Badges-22C55E?style=for-the-badge&logo=holopin&logoColor=white" /></a>
-  <a href="mailto:prathamore8806@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://pratha.runs-on.dev/"><img src="https://img.shields.io/badge/Portfolio-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/pratha-more-9598a931a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="https://www.holopin.io/@prathaaa8806"><img src="https://img.shields.io/badge/Holopin-22C55E?style=for-the-badge&logo=holopin&logoColor=white" alt="Holopin" /></a> <a href="mailto:prathamore8806@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=prathaaa8806&mode=light&v=2026-11-11" />
+    <img src="https://www.gitskins.com/api/section/metro-map?username=prathaaa8806&mode=dark&v=2026-11-11" width="100%" alt="Prathaa More's repositories as a metro map, one line per language" />
+  </picture>
+  <br />
+  <sub>🚇 <em>Every line is a language I write; every stop is one of my projects.</em></sub>
 </p>
 
 ---
@@ -92,7 +98,7 @@
     </td>
     <td align="center" width="145">
       <a href="https://www.holopin.io/@prathaaa8806#badges">
-        <img width="719" height="676" alt="eyJidWNrZXQiOiJob2xvcGluLWFzc2V0cyIsImtleSI6ImFzc2V0cy9jbDd0ZDhncDUwMTMyMDlrMHd1OHFlNHg5IiwiZWRpdHMiOnsicm90YXRlIjpudWxsfX0=" src="https://github.com/user-attachments/assets/a16b009f-271c-4218-ae95-39c5a646ef3c" />
+        <img src="https://github.com/user-attachments/assets/a16b009f-271c-4218-ae95-39c5a646ef3c" width="60" alt="Early Bird Pegasaurus" />
       </a><br />
       <strong>Holopin Early Bird</strong>
     </td>
@@ -100,13 +106,29 @@
 </table>
 <!-- ACHIEVEMENTS:END -->
 
+<p align="center">
+  <a href="https://holopin.io/@prathaaa8806">
+    <img src="https://holopin.me/prathaaa8806" alt="@prathaaa8806's Holopin board" />
+  </a>
+</p>
+
+---
+
 ### 📊 GitHub Streak & Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=prathaaa8806&theme=tokyonight&hide_border=true" alt="Pratha's GitHub Streak" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=prathaaa8806&mode=light&v=2026-11-11" />
+    <img src="https://www.gitskins.com/api/section/metro-log?username=prathaaa8806&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+  </picture>
+</p>
+
 ---
+
 ### 🌐 Connect With Me
 
 - 🌐 **Portfolio:** [PRATHA V. MORE](https://pratha.runs-on.dev/)
