@@ -111,7 +111,7 @@
 ### 📊 GitHub Streak & Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=prathaaa8806&theme=tokyonight&hide_border=true" alt="Pratha's GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=prathaaa8806&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata" alt="Pratha's GitHub Streak" />
 </p>
 
 <p align="center">
