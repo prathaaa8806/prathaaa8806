@@ -100,6 +100,13 @@
 
 ---
 
+### 📊 GitHub Streak & Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=prathaaa8806&theme=tokyonight&hide_border=true" alt="Pratha's GitHub Streak" />
+</p>
+
+---
 ### 🌐 Connect With Me
 
 - 🌐 **Portfolio:** [PRATHA V. MORE](https://pratha.runs-on.dev/)
