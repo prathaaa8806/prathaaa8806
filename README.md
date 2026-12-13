@@ -92,7 +92,7 @@
     </td>
     <td align="center" width="145">
       <a href="https://www.holopin.io/@prathaaa8806#badges">
-        <img src="https://github.com/user-attachments/assets/20aa704a-f1e0-43a0-92c3-941ff892701c" width="60" alt="Early Bird Pegasaurus" />
+        <img width="719" height="676" alt="eyJidWNrZXQiOiJob2xvcGluLWFzc2V0cyIsImtleSI6ImFzc2V0cy9jbDd0ZDhncDUwMTMyMDlrMHd1OHFlNHg5IiwiZWRpdHMiOnsicm90YXRlIjpudWxsfX0=" src="https://github.com/user-attachments/assets/a16b009f-271c-4218-ae95-39c5a646ef3c" />
       </a><br />
       <strong>Holopin Early Bird</strong>
     </td>
