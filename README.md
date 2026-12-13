@@ -1,54 +1,28 @@
-## Code, curiosity & accessibility
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=prathaaa8806&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-tank?username=prathaaa8806&mode=dark&v=2026-11-11" width="100%" alt="Prathaa More's repositories as an aquarium" />
+</picture>
 
-<div align="center">
+<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
 
-# Prathaa More
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=prathaaa8806&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-about?username=prathaaa8806&mode=dark&v=2026-11-11" width="100%" alt="About Prathaa More: B.Tech AI &amp;amp; ML Student | Developer | Building AI-powered applications, intelligent systems &amp;amp; innovative solutions and modern technologies" />
+</picture>
 
-> Frontend or full-stack engineer
+<a href="https://github.com/prathaaa8806/Aurevix"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=prathaaa8806&i=0&r=Aurevix&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=prathaaa8806&i=0&r=Aurevix&mode=dark&v=2026-11-11" width="49%" alt="Aurevix: AI-Powered Multimodal Gesture &amp; Voice Control Interaction Platform" /></picture></a> <a href="https://github.com/prathaaa8806/College_GPT"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=prathaaa8806&i=1&r=College_GPT&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=prathaaa8806&i=1&r=College_GPT&mode=dark&v=2026-11-11" width="49%" alt="College_GPT: " /></picture></a>
+<a href="https://github.com/prathaaa8806/prathaaa8806"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=prathaaa8806&i=2&r=prathaaa8806&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=prathaaa8806&i=2&r=prathaaa8806&mode=dark&v=2026-11-11" width="49%" alt="prathaaa8806: " /></picture></a> <a href="https://github.com/prathaaa8806/loop-of-legends"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=prathaaa8806&i=3&r=loop-of-legends&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=prathaaa8806&i=3&r=loop-of-legends&mode=dark&v=2026-11-11" width="49%" alt="loop-of-legends: " /></picture></a>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=prathaaa8806&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250487707%3Fv%3D4" alt="prathaaa8806 hero visual" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=prathaaa8806&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-stack?username=prathaaa8806&mode=dark&v=2026-11-11" width="100%" alt="Languages: Python, JavaScript, PHP, HTML, CSS, C#" />
+</picture>
 
-</div>
-
-## What I’m exploring
-
-B.Tech AI &amp; ML Student | Developer | Building AI-powered applications, intelligent systems &amp; innovative solutions and modern technologies.
-
-- 🌐 [Website](https://pratha.runs-on.dev)
-- 👥 **5** followers · **7** following
-
-## Projects in practice
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=prathaaa8806&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250487707%3Fv%3D4" alt="prathaaa8806 projects visual" />
-</p>
-
-## Languages & tools
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=prathaaa8806&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250487707%3Fv%3D4" alt="prathaaa8806 stack visual" />
-</p>
-
-## GitHub at a glance
-
-<table>
-<tr><td align="center"><b>8</b><br/><sub>repos</sub></td><td align="center"><b>36</b><br/><sub>stars</sub></td><td align="center"><b>119</b><br/><sub>contributions</sub></td></tr>
-</table>
-
-## Contribution calendar
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=prathaaa8806&theme=github-dark" alt="prathaaa8806 contribution activity" />
-</p>
-
-## Find me on GitHub
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=prathaaa8806&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250487707%3Fv%3D4" alt="prathaaa8806 social visual" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=prathaaa8806&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-log?username=prathaaa8806&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
 <a href="https://github.com/prathaaa8806">GitHub</a> · <a href="https://pratha.runs-on.dev">Website</a>
 
-<p align="center"><sub>Prathaa More · <a href="https://www.gitskins.com/readme-generator?template=community-lunar-lab-3v0x">Lunar Lab</a> template by <a href="https://www.gitskins.com/creators/lunadebugs">@lunadebugs</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=indie-hacker">Indie Hacker</a> by GitSkins · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
