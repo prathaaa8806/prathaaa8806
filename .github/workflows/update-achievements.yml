@@ -1,0 +1,97 @@
+name: Auto-Update Achievements
+
+on:
+  schedule:
+    - cron: "0 */6 * * *" # Har 6 hours mein automatic check karega
+  workflow_dispatch: # Manual "Run workflow" button ke liye
+
+permissions:
+  contents: write
+
+jobs:
+  update-achievements:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
+
+      - name: Fetch achievements & update README
+        run: |
+          python3 - <<'EOF'
+          import html
+          import re
+          import urllib.request
+
+          USERNAME = "prathaaa8806"
+          URL = f"https://github.com/{USERNAME}?tab=achievements"
+          HOLOPIN_BADGE = (
+              "Holopin Early Bird",
+              "https://github.com/user-attachments/assets/20aa704a-f1e0-43a0-92c3-941ff892701c",
+              f"https://www.holopin.io/@{USERNAME}#badges",
+          )
+
+          req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0"})
+          page_html = urllib.request.urlopen(req, timeout=20).read().decode("utf-8", errors="ignore")
+
+          badges = []
+          seen = set()
+          for tag in re.findall(r"<img\b[^>]*achievement-badge-card[^>]*>", page_html):
+              src_m = re.search(r'src=["\']([^"\']+)["\']', tag)
+              alt_m = re.search(r'alt=["\']Achievement:\s*([^"\']+)["\']', tag)
+              if src_m and alt_m:
+                  name = html.unescape(alt_m.group(1)).strip()
+                  src = html.unescape(src_m.group(1)).strip()
+                  if name not in seen:
+                      seen.add(name)
+                      badges.append((name, src, f"https://github.com/{USERNAME}?tab=achievements"))
+
+          if not badges:
+              raise SystemExit("No achievements parsed; skipping README update.")
+
+          badges.append(HOLOPIN_BADGE)
+
+          rows = []
+          for i in range(0, len(badges), 5):
+              cells = []
+              for name, src, link in badges[i:i + 5]:
+                  cells.append(
+                      f'    <td align="center" width="145">\n'
+                      f'      <a href="{link}">\n'
+                      f'        <img src="{src}" width="60" alt="{name}" />\n'
+                      f'      </a><br />\n'
+                      f'      <strong>{name}</strong>\n'
+                      f'    </td>'
+                  )
+              rows.append("  <tr>\n" + "\n".join(cells) + "\n  </tr>")
+
+          table_html = (
+              "<!-- ACHIEVEMENTS:START -->\n"
+              '<table align="center">\n'
+              + "\n".join(rows)
+              + "\n</table>\n"
+              "<!-- ACHIEVEMENTS:END -->"
+          )
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              readme = f.read()
+
+          new_readme = re.sub(
+              r"<!-- ACHIEVEMENTS:START -->.*?<!-- ACHIEVEMENTS:END -->",
+              table_html,
+              readme,
+              flags=re.DOTALL,
+          )
+
+          if new_readme != readme:
+              with open("README.md", "w", encoding="utf-8") as f:
+                  f.write(new_readme)
+              print(f"Updated README with {len(badges)} badges.")
+          else:
+              print("No changes detected.")
+          EOF
+
+      - name: Commit updated README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git diff --quiet README.md || (git add README.md && git commit -m "chore: auto-update unlocked achievements" && git push)
