@@ -1,42 +1,44 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&height=55&lines=Hi%2C+I'm+Pratha+Vaibhav+More+%F0%9F%91%8B;Second-Year+B.Tech+AI+%26+ML+Student;AI+Agents%2C+LLMs+%26+Full-Stack+Developer" alt="Typing SVG" />
+</p>
 
-# Hi, I'm Pratha Vaibhav More 👋
+<p align="center">
+  <a href="https://pratha.runs-on.dev/"><img src="https://img.shields.io/badge/Portfolio-pratha.runs--on.dev-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/pratha-more-9598a931a/"><img src="https://img.shields.io/badge/LinkedIn-Pratha%20More-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.holopin.io/@prathaaa8806"><img src="https://img.shields.io/badge/Holopin-Badges-22C55E?style=for-the-badge&logo=holopin&logoColor=white" /></a>
+  <a href="mailto:prathamore8806@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+---
 
 ### 🚀 About Me
 
-- 🎓 Second-year B.Tech student specializing in Artificial Intelligence and Machine Learning.
-- 💻 Developer passionate about Artificial Intelligence, intelligent systems, automation, and software engineering.
-- 🤖 Building AI-powered applications, autonomous agents, and intelligent desktop systems.
-- 🛠️ Working with Python, C#, JavaScript, React.js, Node.js, and .NET.
-- 🧠 Exploring Large Language Models (LLMs), Generative AI, Computer Vision, and Machine Learning.
+- 🎓 Second-year **B.Tech student** specializing in **Artificial Intelligence and Machine Learning**.
+- 💻 Developer passionate about **Artificial Intelligence, intelligent systems, automation, and software engineering**.
+- 🤖 Focused on **AI-powered applications, autonomous agents, and intelligent desktop systems**.
+- 🛠️ Working with **Python, C#, JavaScript, React.js, Node.js, and .NET**.
+- 🧠 Exploring **Large Language Models (LLMs), Generative AI, Computer Vision, and Machine Learning**.
 - 🌱 Constantly learning, experimenting, and transforming innovative ideas into practical solutions.
 
 ---
 
 ### 🛠️ Tech Stack
 
-**Languages:**  
-Python, C#, JavaScript, SQL, C++
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,cs,cpp,js,html,css,react,nodejs,express,dotnet,mongodb,mysql,sqlite,opencv,git,github,vscode,visualstudio,postman,powershell&perline=10&theme=dark" alt="Tech Stack" />
+  </a>
+</p>
 
-**Frontend Development:**  
-HTML5, CSS3, React.js, WPF, XAML
-
-**Backend Development:**  
-Node.js, Express.js, ASP.NET Core, REST APIs
-
-**Databases:**  
-MongoDB, MySQL, SQLite
-
-**AI & Machine Learning:**  
-Machine Learning, Large Language Models (LLMs), Generative AI, Computer Vision, OpenCV, MediaPipe, AI Agents
-
-**.NET Ecosystem:**  
-C#, .NET 8.0, WPF, ASP.NET Core
-
-**AI & API Integration:**  
-Groq API, Vision Models, Microsoft Edge-TTS
-
-**Tools & Platforms:**  
-Git, GitHub, VS Code, Visual Studio, Postman, PowerShell
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Languages** | Python, C#, JavaScript, SQL, C++ |
+| **Frontend Development** | HTML5, CSS3, React.js, WPF, XAML |
+| **Backend Development** | Node.js, Express.js, ASP.NET Core, REST APIs |
+| **Databases** | MongoDB, MySQL, SQLite |
+| **AI & Machine Learning** | Machine Learning, Large Language Models (LLMs), Generative AI, Computer Vision, OpenCV, MediaPipe, AI Agents |
+| **.NET & API Integrations** | C#, .NET 8.0, WPF, ASP.NET Core, Groq API, Vision Models, Microsoft Edge-TTS |
+| **Tools & Platforms** | Git, GitHub, VS Code, Visual Studio, Postman, PowerShell |
 
 ---
 
@@ -54,16 +56,59 @@ Git, GitHub, VS Code, Visual Studio, Postman, PowerShell
 
 ### 🎓 Education
 
-- **B.Tech in Artificial Intelligence and Machine Learning** – Currently Pursuing (Second Year).
-- **Diploma in Computer Engineering** – Completed (2024–2026).
+- **B.Tech in Artificial Intelligence and Machine Learning** — *Currently Pursuing (Second Year)*
+- **Diploma in Computer Engineering** — *Completed (2024–2026)*
+
+---
+
+### 🏆 Achievements & Badges
+
+<table align="center">
+  <tr>
+    <td align="center" width="160">
+      <a href="https://github.com/prathaaa8806?tab=achievements">
+        <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="60" alt="Pull Shark" />
+      </a><br />
+      <strong>Pull Shark</strong>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/prathaaa8806?tab=achievements">
+        <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="60" alt="YOLO" />
+      </a><br />
+      <strong>YOLO</strong>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/prathaaa8806?tab=achievements">
+        <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="60" alt="Quickdraw" />
+      </a><br />
+      <strong>Quickdraw</strong>
+    </td>
+    <td align="center" width="160">
+      <a href="https://www.holopin.io/@prathaaa8806#badges">
+        <img src="https://github.com/user-attachments/assets/20aa704a-f1e0-43a0-92c3-941ff892701c" width="60" alt="Early Bird Pegasaurus" />
+      </a><br />
+      <strong>Holopin Early Bird</strong>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://holopin.io/@prathaaa8806">
+    <img src="https://holopin.me/prathaaa8806" alt="@prathaaa8806's Holopin board" />
+  </a>
+</p>
+
+---
 
 ### 🌐 Connect With Me
 
 - 🌐 **Portfolio:** [PRATHA V. MORE](https://pratha.runs-on.dev/)
-- 💻 GitHub: [Prathaa!!!](https://github.com/prathaaa8806)
-- 💼 LinkedIn: [Pratha More](https://www.linkedin.com/in/pratha-more-9598a931a/)
-- 📧 Email: [prathamore8806@gmail.com](mailto:prathamore8806@gmail.com)
+- 💻 **GitHub:** [Prathaa More](https://github.com/prathaaa8806)
+- 💼 **LinkedIn:** [Pratha More](https://www.linkedin.com/in/pratha-more-9598a931a/)
+- 📧 **Email:** [prathamore8806@gmail.com](mailto:prathamore8806@gmail.com)
 
 ---
 
-✨ *Learning, Building, Innovating — One Project at a Time.*
+<p align="center">
+  ✨ <em>Learning, Building, Innovating — One Project at a Time.</em>
+</p>
