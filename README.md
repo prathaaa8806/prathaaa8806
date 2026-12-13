@@ -116,8 +116,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=prathaaa8806&mode=light&v=2026-11-11" />
-    <img src="https://www.gitskins.com/api/section/metro-log?username=prathaaa8806&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=prathaaa8806&mode=light&v=2026-12-14" />
+    <img src="https://www.gitskins.com/api/section/metro-log?username=prathaaa8806&mode=dark&v=2026-12-14" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
   </picture>
 </p>
 
