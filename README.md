@@ -106,12 +106,6 @@
 </table>
 <!-- ACHIEVEMENTS:END -->
 
-<p align="center">
-  <a href="https://holopin.io/@prathaaa8806">
-    <img src="https://holopin.me/prathaaa8806" alt="@prathaaa8806's Holopin board" />
-  </a>
-</p>
-
 ---
 
 ### 📊 GitHub Streak & Activity
