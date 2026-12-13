@@ -63,27 +63,34 @@
 
 ### 🏆 Achievements & Badges
 
+<!-- ACHIEVEMENTS:START -->
 <table align="center">
   <tr>
-    <td align="center" width="160">
+    <td align="center" width="145">
       <a href="https://github.com/prathaaa8806?tab=achievements">
-        <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="60" alt="Pull Shark" />
+        <img src="https://github.githubassets.com/assets/starstruck-default--light-medium-65b31ef2251e.png" width="60" alt="Starstruck" />
+      </a><br />
+      <strong>Starstruck</strong>
+    </td>
+    <td align="center" width="145">
+      <a href="https://github.com/prathaaa8806?tab=achievements">
+        <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="60" alt="Pull Shark" />
       </a><br />
       <strong>Pull Shark</strong>
     </td>
-    <td align="center" width="160">
+    <td align="center" width="145">
       <a href="https://github.com/prathaaa8806?tab=achievements">
-        <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="60" alt="YOLO" />
+        <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="60" alt="YOLO" />
       </a><br />
       <strong>YOLO</strong>
     </td>
-    <td align="center" width="160">
+    <td align="center" width="145">
       <a href="https://github.com/prathaaa8806?tab=achievements">
-        <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="60" alt="Quickdraw" />
+        <img src="https://github.githubassets.com/assets/quickdraw-default--light-medium-5450fadcbe37.png" width="60" alt="Quickdraw" />
       </a><br />
       <strong>Quickdraw</strong>
     </td>
-    <td align="center" width="160">
+    <td align="center" width="145">
       <a href="https://www.holopin.io/@prathaaa8806#badges">
         <img src="https://github.com/user-attachments/assets/20aa704a-f1e0-43a0-92c3-941ff892701c" width="60" alt="Early Bird Pegasaurus" />
       </a><br />
@@ -91,14 +98,7 @@
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <a href="https://holopin.io/@prathaaa8806">
-    <img src="https://holopin.me/prathaaa8806" alt="@prathaaa8806's Holopin board" />
-  </a>
-</p>
-
----
+<!-- ACHIEVEMENTS:END -->
 
 ### 📊 GitHub Streak & Activity
 
