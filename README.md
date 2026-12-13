@@ -1,121 +1,115 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&height=55&lines=Hi%2C+I'm+Pratha+Vaibhav+More+%F0%9F%91%8B;Second-Year+B.Tech+AI+%26+ML+Student;AI+Agents%2C+LLMs+%26+Full-Stack+Developer" alt="Typing SVG" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://pratha.runs-on.dev/"><img src="https://img.shields.io/badge/Portfolio-pratha.runs--on.dev-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/pratha-more-9598a931a/"><img src="https://img.shields.io/badge/LinkedIn-Pratha%20More-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.holopin.io/@prathaaa8806"><img src="https://img.shields.io/badge/Holopin-Badges-22C55E?style=for-the-badge&logo=holopin&logoColor=white" /></a>
-  <a href="mailto:prathamore8806@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · prathaaa8806</sub></p>
+<h1>Prathaa More</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>B.Tech AI &amp; ML Student | Developer | Building AI-powered applications, intelligent systems &amp; innovative solutions and modern technologies.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
----
-
-### 🚀 About Me
-
-- 🎓 Second-year **B.Tech student** specializing in **Artificial Intelligence and Machine Learning**.
-- 💻 Developer passionate about **Artificial Intelligence, intelligent systems, automation, and software engineering**.
-- 🤖 Focused on **AI-powered applications, autonomous agents, and intelligent desktop systems**.
-- 🛠️ Working with **Python, C#, JavaScript, React.js, Node.js, and .NET**.
-- 🧠 Exploring **Large Language Models (LLMs), Generative AI, Computer Vision, and Machine Learning**.
-- 🌱 Constantly learning, experimenting, and transforming innovative ideas into practical solutions.
-
----
-
-### 🛠️ Tech Stack
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,cs,cpp,js,html,css,react,nodejs,express,dotnet,mongodb,mysql,sqlite,opencv,git,github,vscode,visualstudio,postman,powershell&perline=10&theme=dark" alt="Tech Stack" />
-  </a>
-</p>
-
-| Category | Technologies & Tools |
-| :--- | :--- |
-| **Languages** | Python, C#, JavaScript, SQL, C++ |
-| **Frontend Development** | HTML5, CSS3, React.js, WPF, XAML |
-| **Backend Development** | Node.js, Express.js, ASP.NET Core, REST APIs |
-| **Databases** | MongoDB, MySQL, SQLite |
-| **AI & Machine Learning** | Machine Learning, Large Language Models (LLMs), Generative AI, Computer Vision, OpenCV, MediaPipe, AI Agents |
-| **.NET & API Integrations** | C#, .NET 8.0, WPF, ASP.NET Core, Groq API, Vision Models, Microsoft Edge-TTS |
-| **Tools & Platforms** | Git, GitHub, VS Code, Visual Studio, Postman, PowerShell |
-
----
-
-### 📈 Current Interests
-
-- Artificial Intelligence & Machine Learning
-- Autonomous AI Agents and Agentic Systems
-- Generative AI and Large Language Models
-- Computer Vision and Intelligent Interaction
-- .NET Desktop Application Development
-- Full-Stack Development
-- Open-Source Contributions
-
----
-
-### 🎓 Education
-
-- **B.Tech in Artificial Intelligence and Machine Learning** — *Currently Pursuing (Second Year)*
-- **Diploma in Computer Engineering** — *Completed (2024–2026)*
-
----
-
-### 🏆 Achievements & Badges
-
-<!-- ACHIEVEMENTS:START -->
-<table align="center">
-  <tr>
-    <td align="center" width="145">
-      <a href="https://github.com/prathaaa8806?tab=achievements">
-        <img src="https://github.githubassets.com/assets/starstruck-default--light-medium-65b31ef2251e.png" width="60" alt="Starstruck" />
-      </a><br />
-      <strong>Starstruck</strong>
-    </td>
-    <td align="center" width="145">
-      <a href="https://github.com/prathaaa8806?tab=achievements">
-        <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="60" alt="Pull Shark" />
-      </a><br />
-      <strong>Pull Shark</strong>
-    </td>
-    <td align="center" width="145">
-      <a href="https://github.com/prathaaa8806?tab=achievements">
-        <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="60" alt="YOLO" />
-      </a><br />
-      <strong>YOLO</strong>
-    </td>
-    <td align="center" width="145">
-      <a href="https://github.com/prathaaa8806?tab=achievements">
-        <img src="https://github.githubassets.com/assets/quickdraw-default--light-medium-5450fadcbe37.png" width="60" alt="Quickdraw" />
-      </a><br />
-      <strong>Quickdraw</strong>
-    </td>
-    <td align="center" width="145">
-      <a href="https://www.holopin.io/@prathaaa8806#badges">
-        <img width="719" height="676" alt="eyJidWNrZXQiOiJob2xvcGluLWFzc2V0cyIsImtleSI6ImFzc2V0cy9jbDd0ZDhncDUwMTMyMDlrMHd1OHFlNHg5IiwiZWRpdHMiOnsicm90YXRlIjpudWxsfX0=" src="https://github.com/user-attachments/assets/a16b009f-271c-4218-ae95-39c5a646ef3c" />
-      </a><br />
-      <strong>Holopin Early Bird</strong>
-    </td>
-  </tr>
+<p><a href="https://github.com/prathaaa8806">GitHub</a> &nbsp;·&nbsp; <a href="https://pratha.runs-on.dev">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/250487707?v=4" width="180" alt="Prathaa More GitHub avatar" />
+</td>
+</tr>
 </table>
-<!-- ACHIEVEMENTS:END -->
+</div>
 
-### 📊 GitHub Streak & Activity
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Python · JavaScript · PHP</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>8 repositories · 36 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>119 contributions · 15 active days</p></td>
+</tr>
+</table>
+
+<p><sub>B.Tech AI &amp; ML Student | Developer | Building AI-powered applications, intelligent systems &amp; innovative solutions and modern technologies.</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>8</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>36</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>119</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>5</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=prathaaa8806&theme=tokyonight&hide_border=true" alt="Pratha's GitHub Streak" />
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=prathaaa8806"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=prathaaa8806&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250487707%3Fv%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=prathaaa8806&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250487707%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Prathaa More GitHub proof metrics" />
+</picture></a>
 </p>
 
----
-### 🌐 Connect With Me
+<h2>Selected work</h2>
 
-- 🌐 **Portfolio:** [PRATHA V. MORE](https://pratha.runs-on.dev/)
-- 💻 **GitHub:** [Prathaa More](https://github.com/prathaaa8806)
-- 💼 **LinkedIn:** [Pratha More](https://www.linkedin.com/in/pratha-more-9598a931a/)
-- 📧 **Email:** [prathamore8806@gmail.com](mailto:prathamore8806@gmail.com)
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=prathaaa8806&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250487707%3Fv%3D4&repos=prathaaa8806%2FAurevix%2Cprathaaa8806%2FCollege_GPT%2Cprathaaa8806%2Fprathaaa8806%2Cprathaaa8806%2Floop-of-legends&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=prathaaa8806&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250487707%3Fv%3D4&repos=prathaaa8806%2FAurevix%2Cprathaaa8806%2FCollege_GPT%2Cprathaaa8806%2Fprathaaa8806%2Cprathaaa8806%2Floop-of-legends&v=recruiter-projects-1&mode=dark" width="100%" alt="Prathaa More selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/prathaaa8806/Aurevix">Aurevix</a></h3>
+<p>AI-Powered Multimodal Gesture &amp; Voice Control Interaction Platform</p>
+<p><sub>Python · ⭐ 17 · 🍴 0</sub></p>
+<p><a href="https://github.com/prathaaa8806/Aurevix">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
----
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/prathaaa8806/College_GPT">College_GPT</a></h3><p>A selected public project.</p><p><sub>Jupyter Notebook · ⭐ 3</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/prathaaa8806/prathaaa8806">prathaaa8806</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 3</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/prathaaa8806/loop-of-legends">loop-of-legends</a></h3><p>A selected public project.</p><p><sub>PHP · ⭐ 3</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  ✨ <em>Learning, Building, Innovating — One Project at a Time.</em>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=prathaaa8806&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250487707%3Fv%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=prathaaa8806&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250487707%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Prathaa More technology stack" />
+</picture>
 </p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>52% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>31% of public code</sub></td>
+<td width="20%" align="center"><strong>PHP</strong><br /><sub>6% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>3% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>3% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=prathaaa8806&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250487707%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=prathaaa8806&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250487707%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Prathaa More contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/prathaaa8806">GitHub</a><br /><a href="https://pratha.runs-on.dev">Website</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Prathaa More · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=prathaaa8806">GitSkins</a></sub></p>
