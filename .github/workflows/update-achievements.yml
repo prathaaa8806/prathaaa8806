@@ -26,8 +26,9 @@ jobs:
           URL = f"https://github.com/{USERNAME}?tab=achievements"
           HOLOPIN_BADGE = (
               "Holopin Early Bird",
-              "https://github.com/user-attachments/assets/20aa704a-f1e0-43a0-92c3-941ff892701c",
+              "https://github.com/user-attachments/assets/a16b009f-271c-4218-ae95-39c5a646ef3c",
               f"https://www.holopin.io/@{USERNAME}#badges",
+              "Early Bird Pegasaurus",
           )
 
           req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0"})
@@ -43,7 +44,7 @@ jobs:
                   src = html.unescape(src_m.group(1)).strip()
                   if name not in seen:
                       seen.add(name)
-                      badges.append((name, src, f"https://github.com/{USERNAME}?tab=achievements"))
+                      badges.append((name, src, f"https://github.com/{USERNAME}?tab=achievements", name))
 
           if not badges:
               raise SystemExit("No achievements parsed; skipping README update.")
@@ -53,11 +54,11 @@ jobs:
           rows = []
           for i in range(0, len(badges), 5):
               cells = []
-              for name, src, link in badges[i:i + 5]:
+              for name, src, link, alt_text in badges[i:i + 5]:
                   cells.append(
                       f'    <td align="center" width="145">\n'
                       f'      <a href="{link}">\n'
-                      f'        <img src="{src}" width="60" alt="{name}" />\n'
+                      f'        <img src="{src}" width="60" alt="{alt_text}" />\n'
                       f'      </a><br />\n'
                       f'      <strong>{name}</strong>\n'
                       f'    </td>'
