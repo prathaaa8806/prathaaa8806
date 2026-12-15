@@ -1,21 +1,47 @@
-name: Auto-Update Achievements
+name: Update Bento Profile
 
 on:
   schedule:
-    - cron: "0 */6 * * *" # Har 6 hours mein automatic check karega
-  workflow_dispatch: # Manual "Run workflow" button ke liye
+    - cron: "0 */4 * * *" # Auto-refreshes every 4 hours
+  push:
+    branches:
+      - main
+  workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
+  update-commit-log:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main branch
+        uses: actions/checkout@v4
+
+      - name: Generate Live IST Commit Log SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          OUTPUT_PATH: output/commit-log.svg
+        run: python3 scripts/generate_commit_log.py
+
+      - name: Publish SVG to output branch
+        run: |
+          cd output
+          git init
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add commit-log.svg
+          git commit -m "chore: update commit-log.svg [skip ci]"
+          git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/output
+
   update-achievements:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout profile repo
+      - name: Checkout main branch
         uses: actions/checkout@v4
 
-      - name: Fetch achievements & update README
+      - name: Sync Unlocked Achievements in README
         run: |
           python3 - <<'EOF'
           import html
@@ -56,9 +82,9 @@ jobs:
               cells = []
               for name, src, link, alt_text in badges[i:i + 5]:
                   cells.append(
-                      f'    <td align="center" width="145">\n'
+                      f'    <td align="center" width="150">\n'
                       f'      <a href="{link}">\n'
-                      f'        <img src="{src}" width="60" alt="{alt_text}" />\n'
+                      f'        <img src="{src}" width="58" alt="{alt_text}" />\n'
                       f'      </a><br />\n'
                       f'      <strong>{name}</strong>\n'
                       f'    </td>'
@@ -91,8 +117,8 @@ jobs:
               print("No changes detected.")
           EOF
 
-      - name: Commit updated README
+      - name: Commit updated README if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git diff --quiet README.md || (git add README.md && git commit -m "chore: auto-update unlocked achievements" && git push)
+          git diff --quiet README.md || (git add README.md && git commit -m "chore: auto-update unlocked achievements [skip ci]" && git push)
