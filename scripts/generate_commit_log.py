@@ -132,8 +132,17 @@ def compute_stats(calendar):
 
 
 def embed_svg_into_box(raw_svg: str, box_x: float, box_y: float, box_w: float, box_h: float, default_vb: str):
-    """Extract styles & inner XML from an SVG and fit it into a target box via <g transform>."""
-    vb_m = re.search(r'<svg\b[^>]*\bviewBox=["\']([^"\']+)["\']', raw_svg)
+    """Extract namespaces, styles & inner XML from an SVG and fit it into a target box via <g transform>."""
+    svg_open_m = re.search(r"<svg\b[^>]*>", raw_svg, flags=re.DOTALL)
+    svg_open = svg_open_m.group(0) if svg_open_m else ""
+    extra_ns_list = [
+        f'xmlns:{p}="{u}"'
+        for p, u in re.findall(r'xmlns:(\w+)=["\']([^"\']+)["\']', svg_open)
+        if p != "xlink"
+    ]
+    extra_ns = (" " + " ".join(extra_ns_list)) if extra_ns_list else ""
+
+    vb_m = re.search(r'\bviewBox=["\']([^"\']+)["\']', svg_open)
     viewbox = vb_m.group(1) if vb_m else default_vb
     nums = [float(v) for v in re.split(r"[\s,]+", viewbox.strip()) if v]
     vx, vy, vw, vh = nums[:4] if len(nums) >= 4 else (0.0, 0.0, 880.0, 192.0)
@@ -150,11 +159,11 @@ def embed_svg_into_box(raw_svg: str, box_x: float, box_y: float, box_w: float, b
 
     style_block = "\n  ".join(styles)
     group_block = f'<g transform="translate({tx:.2f}, {ty:.2f}) scale({scale:.6f})">{inner_clean}</g>'
-    return style_block, group_block
+    return extra_ns, style_block, group_block
 
 
 def extract_snake_inner(snake_path: str):
-    """Read Platane/snk SVG (or build offline demo grid) and return (styles, transformed <g>)."""
+    """Read Platane/snk SVG (or build offline demo grid) and return (extra_ns, styles, transformed <g>)."""
     if not os.path.exists(snake_path):
         rects = []
         for c in range(52):
@@ -181,9 +190,9 @@ def render_svg(calendar, snake_path: str, output_path: str):
     total, active_days, cur_streak, longest, busiest = compute_stats(calendar)
     now_ist = datetime.now(IST)
     stamp = now_ist.strftime("%d %b %Y · %I:%M %p IST")
-    snake_styles, snake_group = extract_snake_inner(snake_path)
+    snake_ns, snake_styles, snake_group = extract_snake_inner(snake_path)
 
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 374" width="900" height="374" role="img" aria-label="03 Live GitHub Commit Log and Snake">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"{snake_ns} viewBox="0 0 900 374" width="900" height="374" role="img" aria-label="03 Live GitHub Commit Log and Snake">
   <defs>
     <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070B14"/>

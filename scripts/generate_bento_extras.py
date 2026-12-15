@@ -30,8 +30,17 @@ def http_get(url: str, timeout: int = 25):
 
 
 def embed_svg_into_box(raw_svg: str, box_x: float, box_y: float, box_w: float, box_h: float, default_vb: str):
-    """Extract styles & inner XML from an SVG and fit it into a target box via <g transform>."""
-    vb_m = re.search(r'<svg\b[^>]*\bviewBox=["\']([^"\']+)["\']', raw_svg)
+    """Extract namespaces, styles & inner XML from an SVG and fit it into a target box via <g transform>."""
+    svg_open_m = re.search(r"<svg\b[^>]*>", raw_svg, flags=re.DOTALL)
+    svg_open = svg_open_m.group(0) if svg_open_m else ""
+    extra_ns_list = [
+        f'xmlns:{p}="{u}"'
+        for p, u in re.findall(r'xmlns:(\w+)=["\']([^"\']+)["\']', svg_open)
+        if p != "xlink"
+    ]
+    extra_ns = (" " + " ".join(extra_ns_list)) if extra_ns_list else ""
+
+    vb_m = re.search(r'\bviewBox=["\']([^"\']+)["\']', svg_open)
     viewbox = vb_m.group(1) if vb_m else default_vb
     nums = [float(v) for v in re.split(r"[\s,]+", viewbox.strip()) if v]
     vx, vy, vw, vh = nums[:4] if len(nums) >= 4 else (0.0, 0.0, 880.0, 500.0)
@@ -62,10 +71,11 @@ def embed_svg_into_box(raw_svg: str, box_x: float, box_y: float, box_w: float, b
 
     style_block = "\n  ".join(styles)
     group_block = f'<g transform="translate({tx:.2f}, {ty:.2f}) scale({scale:.6f})">{inner_clean}</g>'
-    return style_block, group_block
+    return extra_ns, style_block, group_block
 
 
 def generate_commit_metro(username: str, out_path: str, demo: bool = False):
+    extra_ns = ""
     style_block = ""
     inner_block = ""
 
@@ -75,7 +85,7 @@ def generate_commit_metro(username: str, out_path: str, demo: bool = False):
             data, ctype = http_get(url, timeout=25)
             text = data.decode("utf-8", errors="ignore")
             if "<svg" in text:
-                style_block, inner_block = embed_svg_into_box(text, 36, 72, 828, 456, "0 0 880 500")
+                extra_ns, style_block, inner_block = embed_svg_into_box(text, 36, 72, 828, 456, "0 0 880 500")
             else:
                 b64 = base64.b64encode(data).decode("ascii")
                 mime = ctype.split(";")[0].strip() or "image/png"
@@ -96,9 +106,9 @@ def generate_commit_metro(username: str, out_path: str, demo: bool = False):
           <circle cx="680" cy="140" r="8" fill="#0D1527" stroke="#10B981" stroke-width="3"/>
           <text x="440" y="455" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="13">COMMIT METRO · LIVE GITSKINS VECTOR SYNC READY</text>
         </svg>'''
-        style_block, inner_block = embed_svg_into_box(demo_svg, 36, 72, 828, 456, "0 0 880 500")
+        extra_ns, style_block, inner_block = embed_svg_into_box(demo_svg, 36, 72, 828, 456, "0 0 880 500")
 
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 546" width="900" height="546" role="img" aria-label="04 Commit Metro Language and Repository Map">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"{extra_ns} viewBox="0 0 900 546" width="900" height="546" role="img" aria-label="04 Commit Metro Language and Repository Map">
   <defs>
     <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070B14"/>
@@ -215,7 +225,7 @@ def generate_achievements(username: str, out_path: str, demo: bool = False):
             f'</g>'
         )
 
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 {total_h}" width="900" height="{total_h}" role="img" aria-label="05 Earned Achievements and Badges">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 {total_h}" width="900" height="{total_h}" role="img" aria-label="05 Earned Achievements and Badges">
   <defs>
     <linearGradient id="bg5" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070B14"/>
