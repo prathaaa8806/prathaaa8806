@@ -18,20 +18,10 @@ jobs:
       - name: Checkout main branch
         uses: actions/checkout@v4
 
-      - name: Generate Animated Contribution Snake SVG
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            output/github-snake-dark.svg?palette=github-dark&color_snake=#8B5CF6&color_dots=#0F172A,#0E4F6E,#0891B2,#38BDF8,#06B6D4
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Generate Unified Bento Commit Log + Snake Card
+      - name: Generate Unified Bento Commit Log + Fish Tank Card
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
-          SNAKE_PATH: output/github-snake-dark.svg
           OUTPUT_PATH: output/commit-log.svg
         run: python3 scripts/generate_commit_log.py
 
@@ -42,19 +32,12 @@ jobs:
           ACH_OUT: output/achievements.svg
         run: python3 scripts/generate_bento_extras.py
 
-      - name: Generate Bento Fish Tank Aquarium Card
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_USERNAME: ${{ github.repository_owner }}
-          FISH_OUT: output/fish-tank.svg
-        run: python3 scripts/generate_fish_tank.py
-
       - name: Publish all Bento SVGs to output branch
         run: |
           cd output
           git init
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add commit-log.svg commit-metro.svg achievements.svg fish-tank.svg github-snake-dark.svg
+          git add commit-log.svg commit-metro.svg achievements.svg
           git commit -m "chore: update unified Bento SVG cards [skip ci]"
           git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/output

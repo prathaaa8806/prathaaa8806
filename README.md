@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/prathaaa8806/prathaaa8806/output/commit-log.svg" width="100%" alt="03 / Commit Log Live GitHub Activity and Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/prathaaa8806/prathaaa8806/output/commit-log.svg" width="100%" alt="03 / Commit Log Live GitHub Activity and Fish Tank" />
 </p>
 
 <p align="center">
@@ -26,10 +26,6 @@
   <a href="https://github.com/prathaaa8806?tab=achievements">
     <img src="https://raw.githubusercontent.com/prathaaa8806/prathaaa8806/output/achievements.svg" width="100%" alt="05 / Earned Achievements & Badges" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/prathaaa8806/prathaaa8806/output/fish-tank.svg" width="100%" alt="06 / Contribution Aquarium — Fish Tank" />
 </p>
 
 <p align="center">
