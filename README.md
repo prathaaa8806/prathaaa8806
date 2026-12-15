@@ -18,6 +18,15 @@
   <img src="https://raw.githubusercontent.com/prathaaa8806/prathaaa8806/output/commit-log.svg" width="100%" alt="03 / Commit Log Live GitHub Activity" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=prathaaa8806&mode=light&v=2026-12-15" />
+    <img src="https://www.gitskins.com/api/section/metro-map?username=prathaaa8806&mode=dark&v=2026-12-15" width="100%" alt="Prathaa More's repositories as a metro map, one line per language" />
+  </picture>
+  <br />
+  <sub>🚇 <em>Commit Metro — every line is a language I write; every stop is one of my projects.</em></sub>
+</p>
+
 ### `04 / EARNED ACHIEVEMENTS & BADGES`
 
 <!-- ACHIEVEMENTS:START -->
