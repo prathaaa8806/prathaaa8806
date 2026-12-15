@@ -128,7 +128,7 @@
   <g transform="translate(306, 68)">
     <!-- 3 KPI Cards -->
     <rect x="0" y="0" width="178" height="74" rx="12" fill="#0D1527" stroke="#1E293B"/>
-    <text x="16" y="35" fill="#38BDF8" font-family="'Segoe UI', sans-serif" font-size="24" font-weight="800">10+</text>
+    <text x="16" y="35" fill="#38BDF8" font-family="'Segoe UI', sans-serif" font-size="24" font-weight="800">9</text>
     <text x="16" y="55" fill="#94A3B8" font-family="'Consolas', monospace" font-size="10" letter-spacing="0.8">PUBLIC REPOS</text>
 
     <rect x="194" y="0" width="178" height="74" rx="12" fill="#0D1527" stroke="#1E293B"/>
