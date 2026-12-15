@@ -42,12 +42,19 @@ jobs:
           ACH_OUT: output/achievements.svg
         run: python3 scripts/generate_bento_extras.py
 
+      - name: Generate Bento Fish Tank Aquarium Card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          FISH_OUT: output/fish-tank.svg
+        run: python3 scripts/generate_fish_tank.py
+
       - name: Publish all Bento SVGs to output branch
         run: |
           cd output
           git init
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add commit-log.svg commit-metro.svg achievements.svg github-snake-dark.svg
+          git add commit-log.svg commit-metro.svg achievements.svg fish-tank.svg github-snake-dark.svg
           git commit -m "chore: update unified Bento SVG cards [skip ci]"
           git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/output

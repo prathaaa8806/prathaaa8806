@@ -131,6 +131,43 @@ def compute_stats(calendar):
     return total, active_days, cur_streak, longest, busiest
 
 
+def add_snake_eyes(svg_xml: str) -> str:
+    """Wrap the Platane/snk snake head (.s0) in a <g class='s s0'> with two glowing eyes."""
+    def _wrap_head(match):
+        attrs = match.group(1)
+        def _get_float(name, default):
+            m = re.search(rf'\b{name}=["\']([^"\']+)["\']', attrs)
+            return float(m.group(1)) if m else default
+
+        cls_m = re.search(r'\bclass=["\']([^"\']+)["\']', attrs)
+        cls_val = cls_m.group(1) if cls_m else "s s0"
+        x = _get_float("x", 0.8)
+        y = _get_float("y", 0.8)
+        w = _get_float("width", 14.4)
+        h = _get_float("height", 14.4)
+        rx = _get_float("rx", 4.5)
+        ry = _get_float("ry", 4.5)
+
+        return (
+            f'<g class="{cls_val}">'
+            f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" ry="{ry}" fill="#8B5CF6"/>'
+            f'<circle cx="{x + w * 0.30:.2f}" cy="{y + h * 0.38:.2f}" r="{w * 0.17:.2f}" style="fill:#FFFFFF"/>'
+            f'<circle cx="{x + w * 0.70:.2f}" cy="{y + h * 0.38:.2f}" r="{w * 0.17:.2f}" style="fill:#FFFFFF"/>'
+            f'<circle cx="{x + w * 0.32:.2f}" cy="{y + h * 0.40:.2f}" r="{w * 0.095:.2f}" style="fill:#070B14"/>'
+            f'<circle cx="{x + w * 0.72:.2f}" cy="{y + h * 0.40:.2f}" r="{w * 0.095:.2f}" style="fill:#070B14"/>'
+            f'<circle cx="{x + w * 0.27:.2f}" cy="{y + h * 0.33:.2f}" r="{w * 0.038:.2f}" style="fill:#67E8F9"/>'
+            f'<circle cx="{x + w * 0.67:.2f}" cy="{y + h * 0.33:.2f}" r="{w * 0.038:.2f}" style="fill:#67E8F9"/>'
+            f'</g>'
+        )
+
+    return re.sub(
+        r'<rect\b([^>]*\bclass=["\'][^"\']*\bs0\b[^"\']*["\'][^>]*)/>',
+        _wrap_head,
+        svg_xml,
+        count=1,
+    )
+
+
 def embed_svg_into_box(raw_svg: str, box_x: float, box_y: float, box_w: float, box_h: float, default_vb: str):
     """Extract namespaces, styles & inner XML from an SVG and fit it into a target box via <g transform>."""
     svg_open_m = re.search(r"<svg\b[^>]*>", raw_svg, flags=re.DOTALL)
@@ -176,12 +213,13 @@ def extract_snake_inner(snake_path: str):
                 elif c == 12 and r == 3:
                     fill = "#8B5CF6"
                 rects.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="11" height="11" rx="2" fill="{fill}"/>')
-        rects.append('<rect x="105" y="101" width="58" height="11" rx="4" fill="#8B5CF6"/>')
-        raw_demo = f'<svg viewBox="0 0 830 130">{"".join(rects)}</svg>'
+        rects.append('<rect x="105" y="101" width="44" height="11" rx="4" fill="#8B5CF6"/>')
+        rects.append('<rect class="s s0" x="148" y="99" width="14.4" height="14.4" rx="4.5" ry="4.5"/>')
+        raw_demo = add_snake_eyes(f'<svg viewBox="0 0 830 130">{"".join(rects)}</svg>')
         return embed_svg_into_box(raw_demo, 38, 178, 824, 162, "0 0 830 130")
 
     with open(snake_path, "r", encoding="utf-8") as f:
-        raw = f.read()
+        raw = add_snake_eyes(f.read())
 
     return embed_svg_into_box(raw, 38, 178, 824, 162, "-16 -32 880 192")
 

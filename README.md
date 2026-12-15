@@ -29,6 +29,10 @@
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/prathaaa8806/prathaaa8806/output/fish-tank.svg" width="100%" alt="06 / Contribution Aquarium — Fish Tank" />
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/pratha-more-9598a931a/"><img src="https://img.shields.io/badge/Let's_Build_Something_Together-06B6D4?style=for-the-badge&labelColor=070B14&logo=linkedin&logoColor=E2E8F0" alt="Let's build something" /></a>
 </p>
 
