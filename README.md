@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://pratha.runs-on.dev/"><img src="https://img.shields.io/badge/Portfolio-06B6D4?style=for-the-badge&labelColor=070B14&logo=vercel&logoColor=E2E8F0" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/pratha-more-9598a931a/"><img src="https://img.shields.io/badge/LinkedIn-38BDF8?style=for-the-badge&labelColor=070B14&logo=linkedin&logoColor=E2E8F0" alt="LinkedIn" /></a> <a href="https://www.holopin.io/@prathaaa8806"><img src="https://img.shields.io/badge/Holopin-10B981?style=for-the-badge&labelColor=070B14&logo=holopin&logoColor=E2E8F0" alt="Holopin" /></a> <a href="mailto:prathamore8806@gmail.com"><img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&labelColor=070B14&logo=gmail&logoColor=E2E8F0" alt="Email" /></a> <img src="https://komarev.com/ghpvc/?username=prathaaa8806&label=Views&color=06B6D4&labelColor=070B14&style=for-the-badge" alt="Profile views" />
+  <a href="https://pratha.runs-on.dev/"><img src="https://img.shields.io/badge/Portfolio-06B6D4?style=for-the-badge&labelColor=070B14&logo=vercel&logoColor=E2E8F0" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/pratha-more-9598a931a/"><img src="https://img.shields.io/badge/LinkedIn-38BDF8?style=for-the-badge&labelColor=070B14&logo=linkedin&logoColor=E2E8F0" alt="LinkedIn" /></a> <a href="https://www.holopin.io/@prathaaa8806"><img src="https://img.shields.io/badge/Holopin-10B981?style=for-the-badge&labelColor=070B14&logo=holopin&logoColor=E2E8F0" alt="Holopin" /></a> <a href="mailto:prathamore8806@gmail.com"><img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&labelColor=070B14&logo=gmail&logoColor=E2E8F0" alt="Email" /></a> 
 </p>
 
 <p align="center">
