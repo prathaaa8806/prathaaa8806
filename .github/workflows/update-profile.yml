@@ -12,18 +12,11 @@ permissions:
   contents: write
 
 jobs:
-  update-commit-log-and-snake:
+  build-profile-svgs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout main branch
         uses: actions/checkout@v4
-
-      - name: Generate Live IST Commit Log Header SVG
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_USERNAME: ${{ github.repository_owner }}
-          OUTPUT_PATH: output/commit-log.svg
-        run: python3 scripts/generate_commit_log.py
 
       - name: Generate Animated Contribution Snake SVG
         uses: Platane/snk/svg-only@v3
@@ -31,104 +24,30 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             output/github-snake-dark.svg?palette=github-dark&color_snake=#8B5CF6&color_dots=#0F172A,#0E4F6E,#0891B2,#38BDF8,#06B6D4
-            output/github-snake.svg?color_snake=#8B5CF6&color_dots=#ebedf0,#bae6fd,#38bdf8,#0284c7,#7c3aed
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Publish SVGs to output branch
+      - name: Generate Unified Bento Commit Log + Snake Card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          SNAKE_PATH: output/github-snake-dark.svg
+          OUTPUT_PATH: output/commit-log.svg
+        run: python3 scripts/generate_commit_log.py
+
+      - name: Generate Bento Commit Metro & Achievements Cards
+        env:
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          METRO_OUT: output/commit-metro.svg
+          ACH_OUT: output/achievements.svg
+        run: python3 scripts/generate_bento_extras.py
+
+      - name: Publish all Bento SVGs to output branch
         run: |
           cd output
           git init
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add commit-log.svg github-snake-dark.svg github-snake.svg
-          git commit -m "chore: update commit-log and contribution snake [skip ci]"
+          git add commit-log.svg commit-metro.svg achievements.svg github-snake-dark.svg
+          git commit -m "chore: update unified Bento SVG cards [skip ci]"
           git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/output
-
-  update-achievements:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout main branch
-        uses: actions/checkout@v4
-
-      - name: Sync Unlocked Achievements in README
-        run: |
-          python3 - <<'EOF'
-          import html
-          import re
-          import urllib.request
-
-          USERNAME = "prathaaa8806"
-          URL = f"https://github.com/{USERNAME}?tab=achievements"
-          HOLOPIN_BADGE = (
-              "Holopin Early Bird",
-              "https://github.com/user-attachments/assets/a16b009f-271c-4218-ae95-39c5a646ef3c",
-              f"https://www.holopin.io/@{USERNAME}#badges",
-              "Early Bird Pegasaurus",
-          )
-
-          req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0"})
-          page_html = urllib.request.urlopen(req, timeout=20).read().decode("utf-8", errors="ignore")
-
-          badges = []
-          seen = set()
-          for tag in re.findall(r"<img\b[^>]*achievement-badge-card[^>]*>", page_html):
-              src_m = re.search(r'src=["\']([^"\']+)["\']', tag)
-              alt_m = re.search(r'alt=["\']Achievement:\s*([^"\']+)["\']', tag)
-              if src_m and alt_m:
-                  name = html.unescape(alt_m.group(1)).strip()
-                  src = html.unescape(src_m.group(1)).strip()
-                  if name not in seen:
-                      seen.add(name)
-                      badges.append((name, src, f"https://github.com/{USERNAME}?tab=achievements", name))
-
-          if not badges:
-              raise SystemExit("No achievements parsed; skipping README update.")
-
-          badges.append(HOLOPIN_BADGE)
-
-          rows = []
-          for i in range(0, len(badges), 5):
-              cells = []
-              for name, src, link, alt_text in badges[i:i + 5]:
-                  cells.append(
-                      f'    <td align="center" width="150">\n'
-                      f'      <a href="{link}">\n'
-                      f'        <img src="{src}" width="58" alt="{alt_text}" />\n'
-                      f'      </a><br />\n'
-                      f'      <strong>{name}</strong>\n'
-                      f'    </td>'
-                  )
-              rows.append("  <tr>\n" + "\n".join(cells) + "\n  </tr>")
-
-          table_html = (
-              "<!-- ACHIEVEMENTS:START -->\n"
-              '<table align="center">\n'
-              + "\n".join(rows)
-              + "\n</table>\n"
-              "<!-- ACHIEVEMENTS:END -->"
-          )
-
-          with open("README.md", "r", encoding="utf-8") as f:
-              readme = f.read()
-
-          new_readme = re.sub(
-              r"<!-- ACHIEVEMENTS:START -->.*?<!-- ACHIEVEMENTS:END -->",
-              table_html,
-              readme,
-              flags=re.DOTALL,
-          )
-
-          if new_readme != readme:
-              with open("README.md", "w", encoding="utf-8") as f:
-                  f.write(new_readme)
-              print(f"Updated README with {len(badges)} badges.")
-          else:
-              print("No changes detected.")
-          EOF
-
-      - name: Commit updated README if changed
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git diff --quiet README.md || (git add README.md && git commit -m "chore: auto-update unlocked achievements [skip ci]" && git push)
