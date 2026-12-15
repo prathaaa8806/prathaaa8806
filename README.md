@@ -20,6 +20,14 @@
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prathaaa8806/prathaaa8806/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prathaaa8806/prathaaa8806/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/prathaaa8806/prathaaa8806/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=prathaaa8806&mode=light&v=2026-12-15" />
     <img src="https://www.gitskins.com/api/section/metro-map?username=prathaaa8806&mode=dark&v=2026-12-15" width="100%" alt="Prathaa More's repositories as a metro map, one line per language" />
   </picture>
