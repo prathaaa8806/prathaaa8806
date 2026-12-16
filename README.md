@@ -33,5 +33,5 @@
 </p>
 
 <p align="center">
-  <sub>✨ <em>Learning, Building, Innovating — One System at a Time.</em></sub>
+  <sub>🧠 <em>Learning, Building, Innovating — One System at a Time.</em></sub>
 </p>
