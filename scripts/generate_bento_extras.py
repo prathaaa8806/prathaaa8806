@@ -168,15 +168,22 @@ def generate_achievements(username: str, out_path: str, demo: bool = False):
         ]
 
     badges.append(("Holopin Early Bird", HOLOPIN_URL, "HOLOPIN"))
+    badges.append(("WOCS Contributor", "assets/wocs-contributor.jpg", "WOCS"))
 
-    # Download icons and embed as inline base64 data URIs (required by GitHub Camo CSP)
+    # Download icons (or load local assets) and embed as inline base64 data URIs (required by GitHub Camo CSP)
     resolved = []
     for name, url, source in badges:
         data_uri = ""
         if not demo:
             try:
-                img_bytes, ctype = http_get(url, timeout=20)
-                mime = ctype.split(";")[0].strip() or "image/png"
+                if os.path.isfile(url):
+                    with open(url, "rb") as img_f:
+                        img_bytes = img_f.read()
+                    ext = os.path.splitext(url)[1].lower()
+                    mime = "image/jpeg" if ext in (".jpg", ".jpeg") else "image/png"
+                else:
+                    img_bytes, ctype = http_get(url, timeout=20)
+                    mime = ctype.split(";")[0].strip() or "image/png"
                 b64 = base64.b64encode(img_bytes).decode("ascii")
                 data_uri = f"data:{mime};base64,{b64}"
             except Exception as exc:
@@ -201,9 +208,12 @@ def generate_achievements(username: str, out_path: str, demo: bool = False):
         tx = start_x + c * (tile_w + gap_x)
         ty = 66 + r * (tile_h + gap_y)
 
-        accent = "#38BDF8" if source == "GITHUB" else "#10B981"
-        pill_bg = "#083344" if source == "GITHUB" else "#064E3B"
-        pill_txt = "#67E8F9" if source == "GITHUB" else "#6EE7B7"
+        if source == "GITHUB":
+            accent, pill_bg, pill_txt = "#38BDF8", "#083344", "#67E8F9"
+        elif source == "WOCS":
+            accent, pill_bg, pill_txt = "#F59E0B", "#451A03", "#FCD34D"
+        else:
+            accent, pill_bg, pill_txt = "#10B981", "#064E3B", "#6EE7B7"
 
         if data_uri:
             icon_el = f'<image x="45" y="14" width="68" height="68" href="{data_uri}" preserveAspectRatio="xMidYMid meet"/>'
