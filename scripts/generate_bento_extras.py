@@ -168,7 +168,7 @@ def generate_achievements(username: str, out_path: str, demo: bool = False):
         ]
 
     badges.append(("Holopin Early Bird", HOLOPIN_URL, "HOLOPIN"))
-    badges.append(("WOCS Contributor", "assets/wocs-contributor.jpg", "WOCS"))
+    badges.append(("WOCS Contributor", "assets/wocs-contributor.png", "WOCS"))
 
     # Download icons (or load local assets) and embed as inline base64 data URIs (required by GitHub Camo CSP)
     resolved = []
