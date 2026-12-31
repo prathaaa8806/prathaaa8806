@@ -24,7 +24,7 @@
 
 <p align="center">
   <a href="https://github.com/prathaaa8806?tab=achievements">
-    <img src="https://raw.githubusercontent.com/prathaaa8806/prathaaa8806/output/achievements.svg" width="100%" alt="05 / Earned Achievements & Badges" />
+    <img src="https://raw.githubusercontent.com/prathaaa8806/prathaaa8806/output/achievements.svg?v=2" width="100%" alt="05 / Earned Achievements & Badges" />
   </a>
 </p>
 
